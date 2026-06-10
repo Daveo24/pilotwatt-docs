@@ -1,0 +1,32 @@
+---
+title: Requirements
+description: Hardware, tariffs, and optional equipment supported by PilotWatt.
+---
+
+## Hardware
+
+| Item | Requirement |
+| --- | --- |
+| Inverter | FoxESS (any model with Cloud API access) |
+| Battery | Any storage paired with your FoxESS inverter (brand does not matter) |
+| Location | UK — used for Agile GSP region and solar forecast |
+
+## Tariffs
+
+| Tariff | Required? | Notes |
+| --- | --- | --- |
+| Octopus Agile **Outgoing** (export) | **Yes** | Variable export rates drive the optimiser and scheduler |
+| Intelligent Octopus (import) | Recommended | Enables cheap overnight charge windows in the scheduler |
+| Fixed export / SEG | No | Not supported yet |
+
+## Optional
+
+- One or two EVs — charge timing suggestions; no direct vehicle API
+- Hypervolt Home 2 — **coming soon** for live charger data. Overnight EV detection works today via grid import inference.
+
+## Not supported yet
+
+- GivEnergy, SolarEdge, SolarMan inverters
+- Non-UK installations
+- Other export tariffs or suppliers
+- Automated EV charger control without your confirmation

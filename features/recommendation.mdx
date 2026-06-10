@@ -1,0 +1,48 @@
+---
+title: Tonight's opportunity
+description: How PilotWatt scores export, store, and charge EV actions.
+---
+
+PilotWatt continuously scores three actions. The highest score becomes **Tonight's opportunity** on Home.
+
+| Action | Meaning |
+| --- | --- |
+| **Export** | Sell from the battery at current Agile export rate |
+| **Store** | Keep energy in the battery for better solar or rates later |
+| **Charge EV** | Charge tonight during cheap import hours |
+
+When scores are within ~5 points, PilotWatt defaults conservatively to **store** and may show a weak or idle signal.
+
+## Confidence bands
+
+Confidence is the **gap between the top two scores**, not a probability:
+
+| Label | Gap |
+| --- | --- |
+| High confidence | ≥ 25 points |
+| Moderate confidence | ≥ 10 points |
+| Low confidence | &lt; 10 points |
+
+## Score factors (summary)
+
+<AccordionGroup>
+  <Accordion title="Export score">
+    - Current rate vs 24-hour average
+    - Bonus if battery SoC &gt; 50%
+    - Bonus if tomorrow's solar forecast exceeds today
+    - Penalty if SoC &lt; 20%
+  </Accordion>
+  <Accordion title="Store score">
+    - Tomorrow vs today solar forecast
+    - Bonus when current rate is well below average
+    - Penalty if battery nearly full (&gt; 90%)
+  </Accordion>
+  <Accordion title="Charge EV score">
+    - Spread between peak and cheapest overnight rate
+    - EV session / departure heuristics when enabled
+  </Accordion>
+</AccordionGroup>
+
+<Note>
+  Exact weights live in the app (`lib/domain/optimiser.ts`). Update this page when scoring changes.
+</Note>

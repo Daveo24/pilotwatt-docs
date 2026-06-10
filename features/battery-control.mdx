@@ -1,0 +1,27 @@
+---
+title: Manual override
+description: Force export, force charge, and return to automatic.
+---
+
+<Note>
+  Stub — expand with screenshots before launch. Behaviour summary below is accurate.
+</Note>
+
+**Home → Manual override** section lets you temporarily override the scheduled plan.
+
+| Button | FoxESS mode | Duration |
+| --- | --- | --- |
+| ⚡ Force Export | Force discharge | ~30 minutes |
+| 🔋 Force Charge | Force charge | ~30 minutes |
+| ↩ Return to Automatic | Self-use | ~30 minutes |
+
+An amber **Manual override** badge appears on Home while active.
+
+## Limits
+
+- Force export blocked below minimum SoC (20% floor for estimates)
+- Force charge blocked when battery already above ~95%
+
+## Scheduler note
+
+Manual control overrides today's plan until the next scheduler run (**15:15 UTC**) pushes tomorrow's schedule again. You can disable the scheduler in Settings if you prefer full manual control via FoxESS.

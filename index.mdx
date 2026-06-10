@@ -1,0 +1,42 @@
+---
+title: Overview
+description: Home energy optimiser for UK households with FoxESS solar, Octopus Agile export, and smart battery scheduling.
+---
+
+PilotWatt connects your **FoxESS** inverter and battery to your **Octopus Agile export** tariff. It tells you what to do with your solar and battery — export now, store for later, or charge your EV tonight — and can push a daily schedule to your inverter automatically.
+
+<CardGroup cols={3}>
+  <Card title="FoxESS" icon="battery-bolt">
+    Live battery, solar, and grid data plus optional manual override.
+  </Card>
+  <Card title="Octopus Agile" icon="chart-line">
+    Half-hourly export rates and settled earnings from your Octopus account.
+  </Card>
+  <Card title="Smart scheduling" icon="calendar">
+    Daily FoxESS schedule built from tomorrow's Agile rates and your cheap import window.
+  </Card>
+</CardGroup>
+
+## Who is this for?
+
+- FoxESS inverter + battery
+- Octopus **Agile Outgoing** export tariff (variable export rates)
+- UK installation
+- Optional: Intelligent Octopus import, one or two EVs
+
+<Note>
+  PilotWatt does not replace your inverter or energy supplier. It reads data via APIs and can set FoxESS work modes when you enable the scheduler or use manual controls.
+</Note>
+
+## App layout
+
+| Tab | What you see |
+| --- | --- |
+| **Home** | Current plan, yesterday's result, tonight's opportunity, monthly net profit, live state, manual override |
+| **Planner** | Tonight's schedule, solar forecast, recent scheduler runs |
+| **History** | Export earnings chart (week / month / year), scheduler log, EV charge history |
+| **Settings** | Credentials, location, scheduler, EV detection |
+
+<Card title="Get started" icon="rocket" href="/getting-started/introduction">
+  Connect FoxESS and Octopus in about 10 minutes.
+</Card>

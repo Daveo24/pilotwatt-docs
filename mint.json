@@ -1,0 +1,77 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "PilotWatt",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#f59e0b",
+    "light": "#fcd34d",
+    "dark": "#b45309"
+  },
+  "topbarLinks": [
+    {
+      "name": "Open app",
+      "url": "https://pilotwatt.app"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Dashboard",
+      "icon": "house",
+      "url": "https://pilotwatt.app"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Getting started",
+      "pages": [
+        "getting-started/introduction",
+        "getting-started/requirements",
+        "getting-started/onboarding",
+        "getting-started/connect-foxess",
+        "getting-started/connect-octopus",
+        "getting-started/your-first-recommendation"
+      ]
+    },
+    {
+      "group": "Features",
+      "pages": [
+        "features/home-screen",
+        "features/recommendation",
+        "features/smart-scheduler",
+        "features/battery-control",
+        "features/earnings",
+        "features/ev-detection"
+      ]
+    },
+    {
+      "group": "How it works",
+      "pages": [
+        "how-it-works/data-sources",
+        "how-it-works/optimiser-logic",
+        "how-it-works/scheduler-logic",
+        "how-it-works/caching"
+      ]
+    },
+    {
+      "group": "Reference",
+      "pages": [
+        "reference/faq",
+        "reference/supported-hardware",
+        "reference/api-keys",
+        "reference/privacy",
+        "reference/terms"
+      ]
+    },
+    {
+      "group": "Changelog",
+      "pages": ["changelog/latest"]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://pilotwatt.app"
+  }
+}

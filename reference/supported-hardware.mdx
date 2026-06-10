@@ -1,0 +1,35 @@
+---
+title: Supported hardware
+description: Inverters, batteries, chargers, and tariffs.
+---
+
+## Inverters
+
+| Status | Models |
+| --- | --- |
+| ✅ Supported | FoxESS (Cloud API) |
+| 🔜 Planned | GivEnergy, SolarEdge, SolarMan |
+
+## Batteries
+
+PilotWatt does not care about battery brand — only that your **FoxESS inverter** reports SoC and accepts work-mode commands via the Cloud API. FoxESS-branded packs, third-party modules, or whatever came with your install are all fine as long as the inverter integration works.
+
+## EV chargers
+
+| Status | Notes |
+| --- | --- |
+| 🔜 Hypervolt Home 2 | Direct API planned |
+| 🔜 Ohme, Zappi | Under consideration |
+| ✅ Today | Grid import inference — no charger API required |
+
+## EVs
+
+Any EV. PilotWatt optimises **when** to charge from the grid, not vehicle telemetry.
+
+## Tariffs
+
+| Tariff | Status |
+| --- | --- |
+| Octopus Agile Outgoing (export) | Required |
+| Intelligent Octopus (import) | Recommended for overnight scheduling |
+| Fixed export / SEG / other suppliers | Not supported |
