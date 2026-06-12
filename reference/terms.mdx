@@ -1,39 +1,42 @@
 ---
-title: Terms
-description: What you agree to when using PilotWatt.
+title: Terms of Service
+description: PilotWatt alpha terms of service.
 ---
 
-PilotWatt is **beta software**, provided as-is. By using the app you accept the points below.
+<Warning>
+  Alpha legal copy — review with counsel before public launch. This page
+  exists so in-app acceptance links resolve correctly.
+</Warning>
+
+## Alpha programme
+
+PilotWatt is offered as a limited alpha to up to 25 households. Features
+may change, break, or be withdrawn without notice.
 
 ## Inverter control
 
-When you connect FoxESS and enable the smart scheduler (or use manual battery controls), you agree that:
+When you enable the **smart scheduler** or use **manual override** controls,
+PilotWatt sends work-mode and schedule commands to your FoxESS inverter via
+the FoxESS Cloud API. You authorise PilotWatt to:
 
-- You authorise PilotWatt to send schedule and mode commands to your inverter using the API credentials you provide
-- You remain solely responsible for your inverter, battery, and energy system
-- PilotWatt is not liable for missed export windows, suboptimal schedules, or any financial loss
-- Manual changes in the FoxESS app may be overwritten by the scheduler
-- You can disable the scheduler at any time in **Settings**
-- PilotWatt operates on a best-efforts basis — scheduled runs may be delayed or missed
+- Read live inverter, battery, and grid data
+- Push daily mode schedules to your inverter
+- Set temporary force export, force charge, or self-use modes when you request them
 
-<Warning>
-  PilotWatt can change your inverter's work mode when the scheduler is enabled. If you need full manual control, turn off the scheduler in Settings before making changes in the FoxESS app.
-</Warning>
+You remain responsible for your installation and for monitoring your system.
+Disable the scheduler in Settings if you prefer full manual control in the
+FoxESS app.
 
-<Note>
-  Disabling the scheduler stops automatic daily pushes. Your existing FoxESS schedule stays in place until you change it yourself.
-</Note>
+## No warranty
 
-## Acceptable use
+PilotWatt is provided **as is**. We do not guarantee savings, uptime, or
+compatibility with future FoxESS or Octopus API changes.
 
-PilotWatt is intended for **UK residential** homes with a FoxESS inverter and Octopus export tariff.
+## Your credentials
 
-During the alpha period, **commercial use is not supported** — do not use PilotWatt to manage sites you do not live at, or for business energy operations.
-
-## Changes
-
-We may update these terms as the product evolves. Continued use of PilotWatt after changes are published means you accept the updated terms.
+You provide API keys voluntarily. You can revoke FoxESS or Octopus access at
+any time and disconnect in Settings.
 
 ## Contact
 
-Questions about these terms? Visit [pilotwatt.app](https://pilotwatt.app).
+Questions: support via the address listed on [pilotwatt.app](https://pilotwatt.app).

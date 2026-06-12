@@ -3,7 +3,7 @@ title: Tonight's opportunity
 description: How PilotWatt scores export, store, and charge EV actions.
 ---
 
-PilotWatt continuously scores three actions. The highest score becomes **Tonight's opportunity** on Home.
+PilotWatt continuously scores three actions. The highest score becomes **Tonight's opportunity** on Home, with **Extra Profit**, a confidence band, and **Act before** (how long the opportunity stays current).
 
 | Action | Meaning |
 | --- | --- |
@@ -11,17 +11,11 @@ PilotWatt continuously scores three actions. The highest score becomes **Tonight
 | **Store** | Keep energy in the battery for better solar or rates later |
 | **Charge EV** | Charge tonight during cheap import hours |
 
-When scores are within ~5 points, PilotWatt defaults conservatively to **store** and may show a weak or idle signal.
+When actions are similarly attractive, PilotWatt defaults conservatively to **store** and may show a weak or idle signal.
 
 ## Confidence bands
 
-Confidence is the **gap between the top two scores**, not a probability:
-
-| Label | Gap |
-| --- | --- |
-| High confidence | ≥ 25 points |
-| Moderate confidence | ≥ 10 points |
-| Low confidence | &lt; 10 points |
+Home labels each opportunity **High**, **Moderate**, or **Low** confidence — how sure PilotWatt is that the recommended action is the best profit opportunity tonight, not a guaranteed outcome.
 
 ## Score factors (summary)
 
