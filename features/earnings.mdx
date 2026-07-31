@@ -3,25 +3,25 @@ title: Earnings
 description: Export revenue, charging cost estimates, and history.
 ---
 
-PilotWatt tracks **export earnings** from Octopus settled consumption data. Charging cost on the home hero is an **estimate** from scheduler logs.
+PilotWatt tracks **export earnings** from Octopus settled consumption data. Charging cost estimates come from scheduler logs.
 
-## Home — Net energy profit
+## Home — Export earnings
 
 When the current month has settled export data:
 
 - **Export earnings** — sum of Octopus export revenue (London calendar month)
-- **Est. charging cost** — sum of `chargeCostPence` from successful scheduler runs this month
-- **Net energy profit** — export minus charge (green when positive)
+- Shown as the Home hero metric
 
-Footer: *Export data as of [date] · Charging cost estimated*
+Charging cost is **not** subtracted from this hero in alpha (estimates still appear on Planner / Yesterday's result where relevant).
 
-Octopus data is typically **24–48 hours behind**. Yesterday's figures may not appear until the following evening.
+Footer reflects Octopus lag — typically **24–48 hours** behind. Yesterday's figures may not appear until the following evening.
 
 ## History tab
 
 - **Earnings chart** — week / month / year bars from Octopus half-hourly export
 - **Scheduler log** — recent runs, export windows, estimates
-- **EV history** — detected overnight sessions when EV is enabled
+
+EV history is computed when detection is enabled but **hidden from the History UI in alpha**.
 
 Early in the month, the chart may show the previous month with a fallback note until current-month readings arrive.
 

@@ -11,7 +11,9 @@ PilotWatt continuously scores three actions. The highest score becomes **Tonight
 | **Store** | Keep energy in the battery for better solar or rates later |
 | **Charge EV** | Charge tonight during cheap import hours |
 
-When actions are similarly attractive, PilotWatt defaults conservatively to **store** and may show a weak or idle signal.
+When the top two scores are within **5 points**, PilotWatt returns **idle** (no strong signal) instead of forcing a pick. Store is not recommended when SoC is already ≥ **85%**.
+
+In alpha, if **charge EV** wins but EV UI is hidden, Home may show the next eligible action instead.
 
 ## Confidence bands
 
@@ -23,17 +25,18 @@ Home labels each opportunity **High**, **Moderate**, or **Low** confidence — h
   <Accordion title="Export score">
     - Current rate vs 24-hour average
     - Bonus if battery SoC &gt; 50%
-    - Bonus if tomorrow's solar forecast exceeds today
+    - Bonus if tomorrow's solar forecast exceeds today × 1.2
     - Penalty if SoC &lt; 20%
   </Accordion>
   <Accordion title="Store score">
     - Tomorrow vs today solar forecast
-    - Bonus when current rate is well below average
+    - Bonus when current rate is well below average (&lt; 0.7× avg)
     - Penalty if battery nearly full (&gt; 90%)
+    - Disabled when SoC ≥ 85%
   </Accordion>
   <Accordion title="Charge EV score">
-    - Spread between peak and cheapest overnight rate
-    - EV session / departure heuristics when enabled
+    - Spread between peak and cheapest overnight rate (23:00–07:00)
+    - Bonus when EV SoC heuristics suggest charging is useful
   </Accordion>
 </AccordionGroup>
 

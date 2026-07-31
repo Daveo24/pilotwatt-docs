@@ -1,23 +1,27 @@
 ---
 title: EV charge detection
-description: Overnight sessions inferred from FoxESS grid import — no charger API required.
+description: Overnight sessions inferred from FoxESS grid import — UI hidden in alpha.
 ---
 
-PilotWatt detects EV charging by monitoring **grid import** from FoxESS during your Intelligent Octopus cheap window. No Hypervolt or vehicle API is required today.
+PilotWatt can detect EV charging by monitoring **grid import** from FoxESS during your Intelligent Octopus cheap window. No Hypervolt or vehicle API is required.
+
+<Note>
+  **Alpha status:** Detection still runs in the background (daily cron + Settings toggle), but Home / History EV cards are **hidden** until direct charger integration ships. Re-enable in product when Hypervolt support lands.
+</Note>
 
 ## How it works
 
-1. A daily job runs at **06:00 UTC** (and can be triggered after scheduler activity)
-2. PilotWatt compares import power to your household baseline overnight
-3. Sustained import above threshold → logged as a charge session (start, duration, kWh, estimated cost)
+1. A daily job runs at **06:00 UTC** for users with EV tracking enabled
+2. PilotWatt compares import power to your household baseline overnight (default baseline **0.3 kW**; charge threshold **1 kW** net)
+3. Sustained import above threshold → logged as a charge session (start, duration, kWh, estimated cost) in Neon
 
-## What you see
+## What you see today
 
 | Location | Content |
 | --- | --- |
-| **Home** | Last night's EV card (when EV enabled) |
-| **Planner** | Detected session on Tonight's Plan when it overlaps the IO window |
-| **History** | EV charge history summary |
+| **Settings → EV** | Toggle and preferences still available |
+| **Home / History** | EV cards hidden in alpha |
+| **Planner** | Detected session may appear on Tonight's Plan when EV is enabled and a session overlaps the IO window |
 
 ## Works best with
 

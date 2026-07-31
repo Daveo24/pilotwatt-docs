@@ -5,8 +5,8 @@ description: FoxESS, Octopus, and Open-Meteo — what PilotWatt fetches and how 
 
 | Source | Data | Refresh | Cache TTL |
 | --- | --- | --- | --- |
-| **FoxESS Cloud API** | Battery SoC, solar kW, grid import/export, work mode | ~5 min (API limit) | 5 min per user |
-| **Octopus Energy API** | Agile export rates (48h), settled export consumption | Rates ~30 min | 30 min (rates); longer for historical slots |
+| **FoxESS Cloud API** | Battery SoC, solar kW, grid import/export, work mode | ~5 min (API limit) | State 5 min; schedule get 60 s |
+| **Octopus Energy API** | Agile export rates (48h), settled export consumption, IO window (GraphQL) | Rates ~30 min | 30 min (rates + IO window); longer for historical slots |
 | **Open-Meteo** | Hourly shortwave radiation → estimated kWh | ~1 hour | 1 hour per user |
 
 ## FoxESS

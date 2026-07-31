@@ -4,7 +4,7 @@ description: Force export, force charge, and return to automatic.
 ---
 
 <Note>
-  Stub — expand with screenshots before launch. Behaviour summary below is accurate.
+  Expand with screenshots before launch. Behaviour summary below matches the app.
 </Note>
 
 **Home → Manual override** section lets you temporarily override the scheduled plan.
@@ -17,11 +17,17 @@ description: Force export, force charge, and return to automatic.
 
 An amber **Manual override** badge appears on Home while active.
 
+## How it interacts with the schedule
+
+PilotWatt **merges** the override into today's existing day plan — it does not wipe the rest of the day by default. Scheduled export windows are protected; confirming is required if your override would interrupt one.
+
+If FoxESS rejects a full merged schedule (errno **40257**), PilotWatt may fall back to a short override push that temporarily replaces the rest of today's inverter plan. Drift repair restores the planned schedule when the inverter drifts out of sync.
+
 ## Limits
 
-- Force export blocked below minimum SoC (20% floor for estimates)
-- Force charge blocked when battery already above ~95%
+- Force export blocked below minimum SoC (**20%**)
+- Force charge blocked when battery already at or above **~95%**
 
 ## Scheduler note
 
-Manual control overrides today's plan until the next scheduler run (**15:15 UTC**) pushes tomorrow's schedule again. You can disable the scheduler in Settings if you prefer full manual control via FoxESS.
+The daily scheduler still runs at **16:30 UTC** and pushes tomorrow's full-day plan. Disable the scheduler in Settings if you prefer full manual control via FoxESS.

@@ -9,15 +9,16 @@ Once FoxESS and Octopus are connected, open **Home**.
 
 | Card | Purpose |
 | --- | --- |
+| **Tonight's opportunity** | Best action — export, store, or charge EV — with reason, Extra Profit, and confidence |
+| **Export earnings** | This month's settled Octopus export revenue (hidden until data settles) |
 | **Current plan** | Plain-English status — what PilotWatt / your inverter is doing now and what's next |
-| **Yesterday's result** | Export earnings and charge cost from last night's successful scheduler run (when available) |
-| **Tonight's opportunity** | Best action tonight — export, store, or charge EV — with reason, saving, and confidence |
-| **Net energy profit** | This month's export earnings minus estimated charging cost (hidden until Octopus has settled data) |
+| **Yesterday's result** | Forecast vs actual from last night's successful scheduler run (when available) |
 | **Live state** | Battery %, solar kW, grid import/export |
 | **Manual override** | Amber badge when you've used Force Export / Force Charge / Return to Automatic |
+| **Battery controls** | Manual force export / charge / automatic |
 | **Rates chart** | Agile export rates for the next 48 hours |
 
-EV charge summary appears on Home when EV detection is enabled. Detailed earnings history is on the **History** tab.
+EV charge summary on Home is **hidden in alpha** (detection still runs if enabled). Detailed earnings history is on the **History** tab.
 
 ## How often it updates
 
@@ -26,11 +27,11 @@ EV charge summary appears on Home when EV detection is enabled. Detailed earning
 | FoxESS live state | About every 5 minutes |
 | Agile rates | About every 30 minutes |
 | Solar forecast | About every hour (Planner tab) |
-| Recommendation | When live inputs refresh |
+| Recommendation | When live inputs refresh (cached ~30 minutes) |
 
 ## "No strong signal"
 
-When export, store, and charge scores are very close, PilotWatt shows a low-confidence or idle recommendation — any option is roughly equal right now. Check again after the next rate window.
+When export, store, and charge scores are within **5 points**, PilotWatt shows an **idle** recommendation — any option is roughly equal right now. Check again after the next rate window.
 
 <Card title="How scoring works" icon="calculator" href="/features/recommendation">
   See the recommendation feature page for score breakdown.

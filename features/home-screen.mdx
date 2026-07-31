@@ -1,9 +1,36 @@
 ---
 title: Home screen
-description: Current plan, yesterday's result, tonight's opportunity, and live state.
+description: Tonight's opportunity, export earnings, current plan, and live state.
 ---
 
 The **Home** tab is your at-a-glance view. PilotWatt avoids inverter jargon (no "Self Use" or "Force Discharge" on the main cards).
+
+## Card order
+
+1. **Tonight's opportunity**
+2. **Export earnings** (monthly hero)
+3. **Current plan**
+4. **Yesterday's result** (when available)
+5. **Live state**
+6. **Manual override** badge (when active)
+7. **Battery controls**
+8. **Agile rates chart**
+
+## Tonight's opportunity
+
+Formerly labelled "Recommendation". Scores **export**, **store**, and **charge EV** and surfaces the winner with:
+
+- Estimated saving (**Extra Profit**)
+- Confidence band (High / Moderate / Low)
+- **Act before** time
+
+When EV UI is hidden in alpha, a winning "charge EV" score may be remapped to the next best action on screen.
+
+## Export earnings
+
+Monthly hero when Octopus has settled export data for the current London calendar month. Shows settled **export earnings** only (charging cost is tracked separately in scheduler estimates, not subtracted on this hero in alpha).
+
+Footer reflects Octopus lag — often **24–48 hours**. Hidden at the start of a month until at least one day has settled.
 
 ## Current plan
 
@@ -18,44 +45,18 @@ Subtext shows the next action or countdown when relevant.
 
 ## Yesterday's result
 
-When yesterday's scheduler run succeeded, Home shows:
+When yesterday's scheduler run succeeded, Home shows forecast vs actual (when Octopus has settled) for that export window, plus estimated charge cost.
 
-- Export earnings for that window
-- Estimated charge cost
-- Net benefit
-
-Data comes from the scheduler log, not live FoxESS.
-
-## Tonight's opportunity
-
-Formerly labelled "Recommendation". Scores **export**, **store**, and **charge EV** and surfaces the winner with:
-
-- Estimated saving
-- Confidence band (High / Moderate / Low)
-- Valid until time
-
-## Net energy profit
-
-Monthly hero when Octopus has settled export data for the current month:
-
-```
-Export earnings (settled)
-− Est. charging cost (from scheduler logs)
-= Net energy profit
-```
-
-Footer shows *Export data as of [date]* — Octopus often lags 24–48 hours.
-
-Hidden at the start of a month until at least one day has settled.
+Data comes from the scheduler log and Octopus earnings — not live FoxESS.
 
 ## Manual override
 
-After you use **Manual override** controls, an amber badge appears until the override window expires (~30 minutes).
+After you use **Manual override** controls, an amber badge appears for the ~30-minute override window.
 
 Buttons:
 
 - ⚡ **Force Export**
 - 🔋 **Force Charge**
-- ↩ **Return to Automatic** (restores self-use behaviour)
+- ↩ **Return to Automatic** (self-use)
 
-Manual changes override today's plan until the next scheduler push.
+Overrides are **merged** into today's schedule for ~30 minutes. If an override would cut a scheduled export window, PilotWatt asks for confirmation first.
